@@ -1,0 +1,106 @@
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:07:28.517Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:07:28.588Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:16:16.206Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:16:16.236Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:19:22.091Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:19:22.136Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:23:44.993Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:24:01.715Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:24:01.730Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2025-09-14T17:24:01.730Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"35519024-d467-4054-a524-e02ae1e30ded"}
+[debug] [2025-09-14T17:24:02.044Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2025-09-14T17:24:02.045Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"ifn_vnTMrCFpr4uW7DsCbPqPCciEUcCDKG1pt0j4dlk"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:26:45.579Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:26:45.587Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2025-09-14T17:26:45.587Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2025-09-14T17:26:45.684Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 200
+[debug] [2025-09-14T17:26:45.685Z] <<< [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:28:00.514Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:28:00.516Z] > authorizing via signed-in user (ckirby1@gmail.com)
+[debug] [2025-09-14T17:28:00.519Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:28:00.520Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:28:00.521Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-14T17:28:00.766Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-14T17:28:00.766Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:29:05.350Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:29:05.352Z] > authorizing via signed-in user (ckirby1@gmail.com)
+[info] 
+=== Firestore Setup Actuation
+[info] ✔  Wrote firestore.rules 
+[info] ✔  Wrote firestore.indexes.json 
+[info] ✔  Wrote configuration info to firebase.json 
+[info] ✔  Wrote project information to .firebaserc 
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:29:16.000Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:29:16.001Z] > authorizing via signed-in user (ckirby1@gmail.com)
+[debug] [2025-09-14T17:29:16.006Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:16.006Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:16.006Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com [none]
+[debug] [2025-09-14T17:29:16.006Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com x-goog-quota-user=projects/mine-38aec
+[debug] [2025-09-14T17:29:16.159Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com 200
+[debug] [2025-09-14T17:29:16.159Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com [omitted]
+[debug] [2025-09-14T17:29:16.160Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:16.160Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:16.160Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com:enable [none]
+[debug] [2025-09-14T17:29:16.160Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com:enable x-goog-quota-user=projects/mine-38aec
+[debug] [2025-09-14T17:29:16.381Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com:enable 200
+[debug] [2025-09-14T17:29:16.381Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/mine-38aec/services/cloudresourcemanager.googleapis.com:enable [omitted]
+[debug] [2025-09-14T17:29:26.391Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:26.391Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:26.392Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/mine-38aec [none]
+[debug] [2025-09-14T17:29:26.471Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/mine-38aec 200
+[debug] [2025-09-14T17:29:26.471Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/mine-38aec {"projectNumber":"1059136239768","projectId":"mine-38aec","lifecycleState":"ACTIVE","name":"Mine","labels":{"firebase":"enabled"},"createTime":"2017-08-24T17:37:53.972Z"}
+[info] Updating Studio Workspace active project to match Firebase CLI 'mine-38aec'
+[error] Failed to update Firebase Project for Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[info] Now using project mine-38aec
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-14T17:29:40.908Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-14T17:29:40.908Z] > authorizing via signed-in user (ckirby1@gmail.com)
+[debug] [2025-09-14T17:29:40.915Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:40.915Z] Checked if tokens are valid: true, expires at: 1757874404686
+[debug] [2025-09-14T17:29:40.916Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/mine-38aec/adminSdkConfig [none]
+[debug] [2025-09-14T17:29:41.134Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/mine-38aec/adminSdkConfig 200
+[debug] [2025-09-14T17:29:41.134Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/mine-38aec/adminSdkConfig {"projectId":"mine-38aec","databaseURL":"https://mine-38aec.firebaseio.com","storageBucket":"mine-38aec.firebasestorage.app","locationId":"us-central"}
